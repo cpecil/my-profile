@@ -53,8 +53,8 @@ export default function LinkInBio() {
   const socialLinks = [
     { icon: <Youtube className="h-5 w-5" />, url: "https://youtube.com/@cpecil", label: "YouTube" },
     { icon: <Github className="h-5 w-5" />, url: "https://github.com/cpecil", label: "GitHub" },
-    { icon: <Mail className="h-5 w-5" />, url: "chaitanya@ecoglos.co.in", label: "Email" },
-    { icon: <Mail className="h-5 w-5" />, url: "cs@ecoglos.co.in", label: "Email" },
+    { icon: <Mail className="h-5 w-5" />, url: "mailto:chaitanya@ecoglos.co.in", label: "Email" },
+    { icon: <Mail className="h-5 w-5" />, url: "mailto:cs@ecoglos.co.in", label: "Email" },
   ]
 
   return (
