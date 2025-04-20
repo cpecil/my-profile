@@ -4,9 +4,8 @@ import type { Metadata } from "next"
 import { ThemeProvider } from "@/components/theme-provider"
 
 export const metadata: Metadata = {
-  title: "Link In Bio | Your Name",
+  title: "Chaitanya Pandey | My Profile",
   description: "Connect with me and discover my content",
-    generator: 'v0.dev'
 }
 
 export default function RootLayout({
