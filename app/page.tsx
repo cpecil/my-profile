@@ -4,7 +4,7 @@ import { useState, useEffect } from "react"
 import Image from "next/image"
 import Link from "next/link"
 import { motion } from "framer-motion"
-import { Instagram, Twitter, Youtube, Github, Mail, Eye, ExternalLink, Share2 } from "lucide-react"
+import { Instagram, Twitter, Youtube, Github, Mail, ExternalLink, Share2 } from "lucide-react"
 
 export default function LinkInBio() {
   const [viewCount, setViewCount] = useState(0)
@@ -22,7 +22,7 @@ export default function LinkInBio() {
     if (navigator.share) {
       try {
         await navigator.share({
-          title: "Check out my links",
+          title: "Chaitanya Pandey",
           text: "Here are all my important links in one place",
           url: shareUrl,
         })
@@ -42,19 +42,21 @@ export default function LinkInBio() {
   }
 
   const links = [
-    { title: "My Portfolio", url: "#", description: "Check out my latest work and projects" },
-    { title: "Digital Products", url: "#", description: "Templates, plugins, and digital resources" },
-    { title: "Latest Blog Post", url: "#", description: "Read my thoughts on design and technology" },
-    { title: "Book a Consultation", url: "#", description: "Let's discuss your next project" },
-    { title: "Free Resources", url: "#", description: "Helpful tools and guides for creators" },
+    { title: "Ecoglos | Website", url: "https://ecoglos.co.in", description: "Check out where I work." },
+    { title: "IntroproAI | Website", url: "https://introproai.ecoglos.co.in", description: "Our work in the field of AI" },
+    { title: "Quiesora | Enterprise Blog", url: "https://quiesora.ecoglos.co.in", description: "Read my thoughts on business and technology" },
+    { title: "IntroproAI Blog | Enterprise Blog", url: "https://blog.ia.ecoglos.co.in", description: "Read what we are innovating at IntroproAI" },
+    { title: "Chaitanya Pandey | Kaggle", url: "https://www.kaggle.com/cpecil", description: "Let's dive into AI" },
+    { title: "Ecoglos Education | Youtube", url: "https://www.youtube.com/@ecogloseducation", description: "Let's dive into the world of Education" },
   ]
 
   const socialLinks = [
-    { icon: <Instagram className="h-5 w-5" />, url: "#", label: "Instagram" },
-    { icon: <Twitter className="h-5 w-5" />, url: "#", label: "Twitter" },
-    { icon: <Youtube className="h-5 w-5" />, url: "#", label: "YouTube" },
-    { icon: <Github className="h-5 w-5" />, url: "#", label: "GitHub" },
-    { icon: <Mail className="h-5 w-5" />, url: "#", label: "Email" },
+    { icon: <Youtube className="h-5 w-5" />, url: "https://youtube.com/@cpecil", label: "YouTube" },
+    { icon: <Github className="h-5 w-5" />, url: "https://github.com/cpecil", label: "GitHub" },
+    { icon: <Mail className="h-5 w-5" />, url: "chaitanya@ecoglos.co.in", label: "Email" },
+    { icon: <Mail className="h-5 w-5" />, url: "cs@ecoglos.co.in", label: "Email" },
+  ]
+
   ]
 
   return (
@@ -79,16 +81,11 @@ export default function LinkInBio() {
                 />
               </div>
             </div>
-            <h1 className="text-2xl font-bold mb-1">Your Name</h1>
-            <p className="text-gray-400 mb-4">Digital Creator & Developer</p>
+            <h1 className="text-2xl font-bold mb-1">Chaitanya Pandey</h1>
+            <p className="text-gray-400 mb-4">Entrepreneur & Developer</p>
             <p className="text-sm text-gray-500 max-w-md">
-              Creating digital experiences and sharing knowledge about design, development, and creativity.
+            Emerging entrepreneur, A Genz Student. self-taught coder, sparking innovation
             </p>
-
-            <div className="flex items-center mt-4 text-xs text-gray-500">
-              <Eye className="h-4 w-4 mr-1" />
-              <span>{viewCount.toLocaleString()} profile views</span>
-            </div>
           </div>
         </motion.div>
 
@@ -155,7 +152,7 @@ export default function LinkInBio() {
           transition={{ duration: 0.5, delay: 0.8 }}
           className="mt-12 text-center text-xs text-gray-600"
         >
-          <p>© {new Date().getFullYear()} Your Brand</p>
+          <p>© {new Date().getFullYear()} Chaitanya Pandey</p>
         </motion.div>
       </div>
     </div>
