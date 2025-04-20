@@ -57,8 +57,6 @@ export default function LinkInBio() {
     { icon: <Mail className="h-5 w-5" />, url: "cs@ecoglos.co.in", label: "Email" },
   ]
 
-  ]
-
   return (
     <div className="min-h-screen bg-[#121212] text-white relative">
       <div className="container max-w-2xl mx-auto px-4 py-16 relative z-10">
@@ -84,7 +82,7 @@ export default function LinkInBio() {
             <h1 className="text-2xl font-bold mb-1">Chaitanya Pandey</h1>
             <p className="text-gray-400 mb-4">Entrepreneur & Developer</p>
             <p className="text-sm text-gray-500 max-w-md">
-            Emerging entrepreneur, A Genz Student. self-taught coder, sparking innovation
+              Emerging entrepreneur, A Genz Student. self-taught coder, sparking innovation
             </p>
           </div>
         </motion.div>
