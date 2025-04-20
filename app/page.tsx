@@ -71,7 +71,7 @@ export default function LinkInBio() {
             <div className="mb-4">
               <div className="rounded-full overflow-hidden h-24 w-24 border border-white/10">
                 <Image
-                  src="/placeholder.svg?height=96&width=96"
+                  src="/cpecil-img.webp?height=96&width=96"
                   alt="Profile"
                   width={96}
                   height={96}
