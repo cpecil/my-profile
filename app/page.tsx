@@ -4,7 +4,7 @@ import { useState, useEffect } from "react"
 import Image from "next/image"
 import Link from "next/link"
 import { motion } from "framer-motion"
-import { Instagram, Twitter, Youtube, Github, Mail, ExternalLink, Share2 } from "lucide-react"
+import { Instagram, Twitter, Youtube, Github, Mail, ExternalLink, Share2, CheckCircle } from "lucide-react"
 
 export default function LinkInBio() {
   const [viewCount, setViewCount] = useState(0)
@@ -79,7 +79,10 @@ export default function LinkInBio() {
                 />
               </div>
             </div>
-            <h1 className="text-2xl font-bold mb-1">Chaitanya Pandey</h1>
+            <div className="flex items-center gap-2">
+              <h1 className="text-2xl font-bold mb-1">Chaitanya Pandey</h1>
+              <CheckCircle className="h-5 w-5 text-blue-500" />
+            </div>
             <p className="text-gray-400 mb-4">Entrepreneur & Developer</p>
             <p className="text-sm text-gray-500 max-w-md">
               Emerging entrepreneur, A Genz Student. self-taught coder, sparking innovation
