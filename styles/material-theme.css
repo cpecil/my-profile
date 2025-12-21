@@ -1,33 +1,25 @@
-/* Material 3 Design Tokens */
 @layer base {
   :root {
-    /* === LIGHT THEME === */
-    
-    /* Primary Colors */
     --m3-primary: #6750A4;
     --m3-on-primary: #FFFFFF;
     --m3-primary-container: #EADDFF;
     --m3-on-primary-container: #21005D;
     
-    /* Secondary Colors */
     --m3-secondary: #625B71;
     --m3-on-secondary: #FFFFFF;
     --m3-secondary-container: #E8DEF8;
     --m3-on-secondary-container: #1D192B;
     
-    /* Tertiary Colors */
     --m3-tertiary: #7D5260;
     --m3-on-tertiary: #FFFFFF;
     --m3-tertiary-container: #FFD8E4;
     --m3-on-tertiary-container: #31111D;
     
-    /* Error Colors */
     --m3-error: #B3261E;
     --m3-on-error: #FFFFFF;
     --m3-error-container: #F9DEDC;
     --m3-on-error-container: #410E0B;
     
-    /* Background & Surface */
     --m3-background: #FFFBFE;
     --m3-on-background: #1C1B1F;
     --m3-surface: #FFFBFE;
@@ -38,42 +30,31 @@
     --m3-surface-container-high: #ECE6F0;
     --m3-surface-container-highest: #E6E0E9;
     
-    /* Outline */
     --m3-outline: #79747E;
     --m3-outline-variant: #CAC4D0;
-    
-    /* Scrim & Shadow */
-    --m3-scrim: #000000;
-    --m3-shadow: #000000;
   }
   
-  /* Dark Theme */
   .dark {
-    /* Primary Colors */
     --m3-primary: #D0BCFF;
     --m3-on-primary: #381E72;
     --m3-primary-container: #4F378B;
     --m3-on-primary-container: #EADDFF;
     
-    /* Secondary Colors */
     --m3-secondary: #CCC2DC;
     --m3-on-secondary: #332D41;
     --m3-secondary-container: #4A4458;
     --m3-on-secondary-container: #E8DEF8;
     
-    /* Tertiary Colors */
     --m3-tertiary: #EFB8C8;
     --m3-on-tertiary: #492532;
     --m3-tertiary-container: #633B48;
     --m3-on-tertiary-container: #FFD8E4;
     
-    /* Error Colors */
     --m3-error: #F2B8B5;
     --m3-on-error: #601410;
     --m3-error-container: #8C1D18;
     --m3-on-error-container: #F9DEDC;
     
-    /* Background & Surface */
     --m3-background: #1C1B1F;
     --m3-on-background: #E6E1E5;
     --m3-surface: #1C1B1F;
@@ -84,25 +65,22 @@
     --m3-surface-container-high: #2B2930;
     --m3-surface-container-highest: #36343B;
     
-    /* Outline */
     --m3-outline: #938F99;
     --m3-outline-variant: #49454F;
-    
-    /* Scrim & Shadow */
-    --m3-scrim: #000000;
-    --m3-shadow: #000000;
   }
 }
 
-/* Material 3 Utility Classes */
 @layer components {
-  /* Typography Classes */
   .m3-display-large {
     @apply text-m3-display-large font-normal;
   }
   
   .m3-headline-large {
     @apply text-m3-headline-large font-normal;
+  }
+  
+  .m3-headline-medium {
+    @apply text-m3-headline-medium font-normal;
   }
   
   .m3-title-large {
@@ -113,11 +91,14 @@
     @apply text-m3-body-large font-normal;
   }
   
-  .m3-label-large {
-    @apply text-m3-label-large font-medium;
+  .m3-body-medium {
+    @apply text-m3-body-medium font-normal;
   }
   
-  /* Surface Styles */
+  .m3-label-large {
+    @apply text-m3-label-large;
+  }
+  
   .m3-surface {
     @apply bg-m3-surface text-m3-on-surface;
   }
@@ -126,7 +107,6 @@
     @apply bg-m3-surface-variant text-m3-on-surface-variant;
   }
   
-  /* Elevation Classes */
   .m3-elevation-1 {
     @apply shadow-m3-1;
   }
@@ -138,4 +118,4 @@
   .m3-elevation-3 {
     @apply shadow-m3-3;
   }
-    }
+  }
