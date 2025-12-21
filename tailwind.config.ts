@@ -11,31 +11,26 @@ const config: Config = {
     extend: {
       // Material 3 Color System
       colors: {
-        // Primary colors
         'm3-primary': 'var(--m3-primary)',
         'm3-on-primary': 'var(--m3-on-primary)',
         'm3-primary-container': 'var(--m3-primary-container)',
         'm3-on-primary-container': 'var(--m3-on-primary-container)',
         
-        // Secondary colors
         'm3-secondary': 'var(--m3-secondary)',
         'm3-on-secondary': 'var(--m3-on-secondary)',
         'm3-secondary-container': 'var(--m3-secondary-container)',
         'm3-on-secondary-container': 'var(--m3-on-secondary-container)',
         
-        // Tertiary colors
         'm3-tertiary': 'var(--m3-tertiary)',
         'm3-on-tertiary': 'var(--m3-on-tertiary)',
         'm3-tertiary-container': 'var(--m3-tertiary-container)',
         'm3-on-tertiary-container': 'var(--m3-on-tertiary-container)',
         
-        // Error colors
         'm3-error': 'var(--m3-error)',
         'm3-on-error': 'var(--m3-on-error)',
         'm3-error-container': 'var(--m3-error-container)',
         'm3-on-error-container': 'var(--m3-on-error-container)',
         
-        // Surface colors
         'm3-surface': 'var(--m3-surface)',
         'm3-on-surface': 'var(--m3-on-surface)',
         'm3-surface-variant': 'var(--m3-surface-variant)',
@@ -44,16 +39,13 @@ const config: Config = {
         'm3-surface-container-high': 'var(--m3-surface-container-high)',
         'm3-surface-container-highest': 'var(--m3-surface-container-highest)',
         
-        // Background
         'm3-background': 'var(--m3-background)',
         'm3-on-background': 'var(--m3-on-background)',
         
-        // Outline
         'm3-outline': 'var(--m3-outline)',
         'm3-outline-variant': 'var(--m3-outline-variant)',
       },
       
-      // Material 3 Border Radius (Shape System)
       borderRadius: {
         'm3-none': '0px',
         'm3-xs': '4px',
@@ -65,7 +57,6 @@ const config: Config = {
         'm3-full': '9999px',
       },
       
-      // Material 3 Shadows (Elevation)
       boxShadow: {
         'm3-1': '0px 1px 2px 0px rgba(0, 0, 0, 0.3), 0px 1px 3px 1px rgba(0, 0, 0, 0.15)',
         'm3-2': '0px 1px 2px 0px rgba(0, 0, 0, 0.3), 0px 2px 6px 2px rgba(0, 0, 0, 0.15)',
@@ -74,7 +65,6 @@ const config: Config = {
         'm3-5': '0px 8px 12px 6px rgba(0, 0, 0, 0.15), 0px 4px 4px 0px rgba(0, 0, 0, 0.3)',
       },
       
-      // Material 3 Typography Scale
       fontSize: {
         'm3-display-large': ['57px', { lineHeight: '64px', letterSpacing: '-0.25px' }],
         'm3-display-medium': ['45px', { lineHeight: '52px' }],
@@ -93,7 +83,6 @@ const config: Config = {
         'm3-label-small': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
       },
       
-      // Animation durations (Material Motion)
       transitionDuration: {
         'm3-short1': '50ms',
         'm3-short2': '100ms',
@@ -109,7 +98,6 @@ const config: Config = {
         'm3-long4': '600ms',
       },
       
-      // Material 3 easing curves
       transitionTimingFunction: {
         'm3-standard': 'cubic-bezier(0.2, 0.0, 0, 1.0)',
         'm3-emphasized': 'cubic-bezier(0.2, 0.0, 0, 1.0)',
@@ -121,4 +109,4 @@ const config: Config = {
   plugins: [],
 };
 
-export default config
+export default config;
