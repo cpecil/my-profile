@@ -1,7 +1,10 @@
 import type { Metadata, Viewport } from "next"
+import localFont from "next/font/local"
 import type { ReactNode } from "react"
 import { profile } from "@/data/profile"
 import "./globals.css"
+
+const nunito = localFont({ src: "./fonts/nunito.woff2", weight: "200 1000", display: "swap" })
 
 // Set NEXT_PUBLIC_SITE_URL to your live address. Vercel's own domain is used otherwise.
 const siteUrl =
@@ -27,7 +30,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body className={nunito.className}>{children}</body>
     </html>
   )
 }
