@@ -1,21 +1,4 @@
 
-// Edit this file to change what the page says. No other file needs to change.
-
-export const profile = {
-  name: "Chaitanya Pandey",
-  role: "Entrepreneur and developer",
-  bio: "Tech enthusiast | Emerging entrepreneur | Gen Z coder | Innovating with AI & Web | Dreaming big, coding bigger | Here to redefine technology 🌐",
-  avatar: "/cpecil-img.webp",
-  email: "chaitanya@ecoglos.in",
-  secondaryEmail: "cp.ecil@yahoo.com",
-}
-
-export const primaryLink = {
-  title: "Visit Ecoglos",
-  description: "The Thing brewing up right now",
-  url: "https://ecoglos.in",
-}
-
 export const linkGroups = [
   {
     heading: "Work",
@@ -39,6 +22,46 @@ export const linkGroups = [
         title: "Ecoglos Education",
         description: "Education videos on YouTube",
         url: "https://www.youtube.com/@ecogloseducation",
+      },
+    ],
+  },
+  {
+    heading: "Connect",
+    links: [
+      {
+        title: "Instagram",
+        description: "Follow me on Instagram",
+        url: "https://www.instagram.com/chaitanyapandey.ecil",
+      },
+      {
+        title: "Facebook",
+        description: "Connect with me on Facebook",
+        url: "https://www.facebook.com/cpecil",
+      },
+      {
+        title: "LinkedIn",
+        description: "My professional network",
+        url: "https://www.linkedin.com/in/cpecil",
+      },
+      {
+        title: "X",
+        description: "Follow my updates on X",
+        url: "https://x.com/cpecoglos",
+      },
+      {
+        title: "Discord",
+        description: "Find me on Discord",
+        url: "https://discord.gg/cpecil",
+      },
+      {
+        title: "Telegram",
+        description: "Connect with me on Telegram",
+        url: "https://t.me/cpecil",
+      },
+      {
+        title: "Substack",
+        description: "Read my writing and newsletters",
+        url: "https://cpecil.substack.com",
       },
     ],
   },
