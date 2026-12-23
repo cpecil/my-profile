@@ -30,7 +30,7 @@ export const linkGroups = [
     links: [
       {
         title: "Instagram",
-        description: "Follow me on Instagram",
+        description: "Find me on Instagram",
         url: "https://www.instagram.com/chaitanyapandey.ecil",
       },
       {
