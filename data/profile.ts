@@ -3,32 +3,25 @@
 export const profile = {
   name: "Chaitanya Pandey",
   role: "Entrepreneur and developer",
-  bio: "Student and self-taught developer building AI and education products at Ecoglos.",
+  bio: "Tech enthusiast | Emerging entrepreneur | Gen Z coder | Innovating with AI & Web | Dreaming big, coding bigger | Here to redefine technology 🌐",
   avatar: "/cpecil-img.webp",
-  email: "chaitanya@ecoglos.co.in",
-  secondaryEmail: "cs@ecoglos.co.in",
+  email: "chaitanya@ecoglos.in",
+  secondaryEmail: "cp.ecil@yahoo.com",
 }
 
 export const primaryLink = {
   title: "Visit Ecoglos",
-  description: "The company where I work",
-  url: "https://ecoglos.co.in",
+  description: "The Thing brewing up right now",
+  url: "https://ecoglos.in",
 }
 
 export const linkGroups = [
   {
     heading: "Work",
     links: [
-      { title: "IntroproAI", description: "Our work in AI", url: "https://introproai.ecoglos.co.in" },
+      { title: "IntroproAI", description: " Honing to bring Our work in AI", url: "https://introproai.in" },
     ],
-  },
-  {
-    heading: "Writing",
-    links: [
-      { title: "Quiesora", description: "My thoughts on business and technology", url: "https://quiesora.ecoglos.co.in" },
-      { title: "IntroproAI blog", description: "What we are building at IntroproAI", url: "https://blog.ia.ecoglos.co.in" },
-    ],
-  },
+  },l
   {
     heading: "Learn and build",
     links: [
