@@ -1,4 +1,21 @@
 
+// Edit this file to change what the page says. No other file needs to change.
+
+export const profile = {
+  name: "Chaitanya Pandey",
+  role: "Entrepreneur and developer",
+  bio: "Tech enthusiast | Emerging entrepreneur | Gen Z coder | Innovating with AI & Web | Dreaming big, coding bigger | Here to redefine technology 🌐",
+  avatar: "/cpecil-img.webp",
+  email: "chaitanya@ecoglos.in",
+  secondaryEmail: "cp.ecil@yahoo.com",
+}
+
+export const primaryLink = {
+  title: "Visit Ecoglos",
+  description: "The Thing brewing up right now",
+  url: "https://ecoglos.in",
+}
+
 export const linkGroups = [
   {
     heading: "Work",
