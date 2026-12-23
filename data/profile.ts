@@ -1,3 +1,4 @@
+
 // Edit this file to change what the page says. No other file needs to change.
 
 export const profile = {
@@ -19,14 +20,26 @@ export const linkGroups = [
   {
     heading: "Work",
     links: [
-      { title: "IntroproAI", description: " Honing to bring Our work in AI", url: "https://introproai.in" },
+      {
+        title: "IntroproAI",
+        description: "Honing to bring our work in AI",
+        url: "https://introproai.in",
+      },
     ],
-  },l
+  },
   {
     heading: "Learn and build",
     links: [
-      { title: "Kaggle", description: "My AI and data work", url: "https://www.kaggle.com/cpecil" },
-      { title: "Ecoglos Education", description: "Education videos on YouTube", url: "https://www.youtube.com/@ecogloseducation" },
+      {
+        title: "Kaggle",
+        description: "My AI and data work",
+        url: "https://www.kaggle.com/cpecil",
+      },
+      {
+        title: "Ecoglos Education",
+        description: "Education videos on YouTube",
+        url: "https://www.youtube.com/@ecogloseducation",
+      },
     ],
   },
 ]
