@@ -1,7 +1,7 @@
 "use client"
 
 import { useRef, useState } from "react"
-import { Check, Copy, Github, Mail, MessageSquare, Send, Share2, X, Youtube } from "lucide-react"
+import { Check, Github, Mail, MessageSquare, Send, Share2, X, Youtube } from "lucide-react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { socials } from "@/data/profile"
@@ -9,7 +9,6 @@ import { socials } from "@/data/profile"
 export function BottomBar({ title, emails }: { title: string; emails: string[] }) {
   const dialog = useRef<HTMLDialogElement>(null)
   const [shared, setShared] = useState("")
-  const [copied, setCopied] = useState("")
   const pathname = usePathname()
   const icons = { YouTube: Youtube, GitHub: Github }
 
@@ -30,15 +29,6 @@ export function BottomBar({ title, emails }: { title: string; emails: string[] }
     setTimeout(() => setShared(""), 2500)
   }
 
-  async function copy(email: string) {
-    try {
-      await navigator.clipboard.writeText(email)
-      setCopied(email)
-    } catch {
-      setCopied("")
-    }
-  }
-
   const item = "flex h-14 min-w-0 flex-1 flex-col items-center justify-center gap-1 rounded-full text-xs font-semibold hover:bg-white/10"
 
   return (
@@ -54,10 +44,7 @@ export function BottomBar({ title, emails }: { title: string; emails: string[] }
         <button
           type="button"
           aria-haspopup="dialog"
-          onClick={() => {
-            setCopied("")
-            dialog.current?.showModal()
-          }}
+          onClick={() => dialog.current?.showModal()}
           className={item}
         >
           <Mail aria-hidden className="h-5 w-5" />
@@ -97,16 +84,12 @@ export function BottomBar({ title, emails }: { title: string; emails: string[] }
                 <a href={`mailto:${email}`} className="flex min-h-[56px] min-w-0 flex-1 items-center break-all pl-4 text-sm text-accent">
                   {email}
                 </a>
-                <button type="button" onClick={() => copy(email)} aria-label={`Copy ${email}`} className="grid h-11 w-11 shrink-0 place-items-center rounded-full hover:bg-white/10">
-                  {copied === email ? <Check aria-hidden className="h-5 w-5" /> : <Copy aria-hidden className="h-5 w-5" />}
-                </button>
                 <a href={`mailto:${email}`} aria-label={`Write to ${email}`} className="mr-2 grid h-11 w-11 shrink-0 place-items-center rounded-full bg-accent text-black hover:opacity-90">
                   <Send aria-hidden className="h-5 w-5" />
                 </a>
               </li>
             ))}
           </ul>
-          <p role="status" className="mt-2 min-h-5 text-sm text-muted">{copied && "Address copied"}</p>
         </div>
       </dialog>
     </>

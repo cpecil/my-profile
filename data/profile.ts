@@ -3,14 +3,24 @@
 export const profile = {
   name: "Chaitanya Pandey",
   role: "Entrepreneur and developer",
-  bio: "Student and self-taught developer building AI and education products at Ecoglos.",
+  bio: "Tech enthusiast | Emerging entrepreneur | Gen Z coder | Innovating with AI & Web | Dreaming big, coding bigger | Here to redefine technology 🌐",
   avatar: "/cpecil-img.webp",
-  email: "chaitanya@ecoglos.co.in",
-  secondaryEmail: "cs@ecoglos.co.in",
+  email: "chaitanya@ecoglos.in",
+  secondaryEmail: "cp.ecil@yahoo.com",
 }
 
-// A normal link has a "url". When something gets several pages or channels, give it
-// "pages" instead and it turns into a collapsible group. Example:
+export type PageLink = { title: string; description: string; url: string }
+export type LinkEntry = PageLink | { title: string; description: string; pages: PageLink[] }
+
+export const primaryLink: PageLink = {
+  title: "Visit Ecoglos",
+  description: "The Thing brewing up right now",
+  url: "https://ecoglos.in",
+}
+
+// HOW TO ADD A COLLAPSIBLE GROUP (not used right now)
+// When something gets several pages or channels, put an entry like this inside any
+// "links" list below. It shows as one row that opens to show its pages.
 //
 //   {
 //     title: "Ecoglos social",
@@ -21,16 +31,72 @@ export const profile = {
 //     ],
 //   },
 
-export type PageLink = { title: string; description: string; url: string }
-export type LinkEntry = PageLink | { title: string; description: string; pages: PageLink[] }
-
-export const links: LinkEntry[] = [
-  { title: "Ecoglos | Website", description: "Check out where I work.", url: "https://ecoglos.co.in" },
-  { title: "IntroproAI | Website", description: "Our work in the field of AI", url: "https://introproai.ecoglos.co.in" },
-  { title: "Quiesora | Enterprise Blog", description: "Read my thoughts on business and technology", url: "https://quiesora.ecoglos.co.in" },
-  { title: "IntroproAI Blog | Enterprise Blog", description: "Read what we are innovating at IntroproAI", url: "https://blog.ia.ecoglos.co.in" },
-  { title: "Chaitanya Pandey | Kaggle", description: "Let's dive into AI", url: "https://www.kaggle.com/cpecil" },
-  { title: "Ecoglos Education | Youtube", description: "Let's dive into the world of Education", url: "https://www.youtube.com/@ecogloseducation" },
+export const linkGroups: { heading: string; links: LinkEntry[] }[] = [
+  {
+    heading: "Work",
+    links: [
+      {
+        title: "IntroproAI",
+        description: "Honing to bring our work in AI",
+        url: "https://introproai.in",
+      },
+    ],
+  },
+  {
+    heading: "Learn and build",
+    links: [
+      {
+        title: "Kaggle",
+        description: "My AI and data work",
+        url: "https://www.kaggle.com/cpecil",
+      },
+      {
+        title: "Ecoglos Education",
+        description: "Education videos on YouTube",
+        url: "https://www.youtube.com/@ecogloseducation",
+      },
+    ],
+  },
+  {
+    heading: "Connect",
+    links: [
+      {
+        title: "Instagram",
+        description: "Find me on Instagram",
+        url: "https://www.instagram.com/chaitanyapandey.ecil",
+      },
+      {
+        title: "Facebook",
+        description: "Connect with me on Facebook",
+        url: "https://www.facebook.com/cpecil",
+      },
+      {
+        title: "LinkedIn",
+        description: "My professional network",
+        url: "https://www.linkedin.com/in/cpecil",
+      },
+      {
+        title: "X",
+        description: "Follow my updates on X",
+        url: "https://x.com/cpecoglos",
+      },
+      {
+        title: "Discord",
+        description: "Find me on Discord",
+        url: "https://discord.gg/cpecil",
+      },
+      {
+        title: "Telegram",
+        description: "Connect with me on Telegram",
+        url: "https://t.me/cpecil",
+      },
+      {
+        title: "Substack",
+        description: "Read my writing and newsletters",
+        url: "https://cpecil.substack.com",
+      },
+    ],
+  },
 ]
 
 export const socials = [

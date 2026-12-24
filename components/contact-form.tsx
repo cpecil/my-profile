@@ -1,6 +1,7 @@
 "use client"
 
-import { useActionState } from "react"
+import { useActionState, useEffect, useRef } from "react"
+import { CircleAlert, CircleCheck } from "lucide-react"
 import { sendContact, type ContactState } from "@/app/actions/contact"
 
 const initial: ContactState = { status: "idle", text: "" }
@@ -8,6 +9,13 @@ const field = "mt-1 w-full rounded-xl border border-zinc-600 bg-black px-4 py-3 
 
 export function ContactForm() {
   const [state, action, pending] = useActionState(sendContact, initial)
+  const popup = useRef<HTMLDialogElement>(null)
+  const failed = state.status === "error"
+
+  // Every submit returns a new state, so the popup opens even if the message repeats.
+  useEffect(() => {
+    if (state.status !== "idle") popup.current?.showModal()
+  }, [state])
 
   return (
     <section id="contact" aria-labelledby="contact-title" className="mt-4 rounded-2xl border border-line bg-surface p-5">
@@ -41,10 +49,28 @@ export function ContactForm() {
         <button type="submit" disabled={pending} className="h-12 w-full rounded-full bg-accent font-bold text-black hover:opacity-90 disabled:opacity-60">
           {pending ? "Sending..." : "Send message"}
         </button>
-        <p role="status" className={`min-h-5 text-sm ${state.status === "error" ? "text-red-400" : "text-green-400"}`}>
-          {state.text}
-        </p>
       </form>
+
+      <dialog
+        ref={popup}
+        aria-labelledby="result-title"
+        aria-describedby="result-text"
+        onClick={(event) => event.target === popup.current && popup.current?.close()}
+        className="w-[calc(100%-2rem)] max-w-sm rounded-3xl border border-line bg-surface p-0 text-ink backdrop:bg-black/80"
+      >
+        <div className="p-6 text-center">
+          {failed ? (
+            <CircleAlert aria-hidden className="mx-auto h-12 w-12 text-red-400" />
+          ) : (
+            <CircleCheck aria-hidden className="mx-auto h-12 w-12 text-green-400" />
+          )}
+          <h2 id="result-title" className="mt-3 text-lg font-bold">{failed ? "Please check" : "Message sent"}</h2>
+          <p id="result-text" className="mt-2 break-words text-sm text-muted">{state.text}</p>
+          <button type="button" onClick={() => popup.current?.close()} className="mt-5 h-12 w-full rounded-full bg-accent font-bold text-black hover:opacity-90">
+            OK
+          </button>
+        </div>
+      </dialog>
     </section>
   )
 }

@@ -42,9 +42,27 @@ function Group({ title, description, pages }: { title: string; description: stri
   )
 }
 
+export function FeaturedLink({ link }: { link: PageLink }) {
+  return (
+    <a
+      href={link.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="mt-8 flex min-h-[80px] items-center justify-between gap-4 rounded-2xl bg-accent px-5 py-4 text-black hover:opacity-90"
+    >
+      <span>
+        <span className="block text-lg font-extrabold">{link.title}</span>
+        <span className="block text-sm">{link.description}</span>
+      </span>
+      <ArrowUpRight aria-hidden className="h-6 w-6 shrink-0" />
+      <span className="sr-only">(opens in a new tab)</span>
+    </a>
+  )
+}
+
 export function LinkList({ links }: { links: LinkEntry[] }) {
   return (
-    <ul className="mt-8 space-y-4">
+    <ul className="space-y-3">
       {links.map((link) => (
         <li key={link.title} className="overflow-hidden rounded-2xl border border-line bg-surface">
           {"pages" in link ? <Group {...link} /> : <LinkRow link={link} />}

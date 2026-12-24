@@ -43,14 +43,7 @@ export default async function OpenGraphImage() {
             </svg>
           </div>
           <div style={{ fontSize: 36, color: "#9dbcff", marginTop: 8 }}>{profile.role}</div>
-          <div style={{ fontSize: 28, color: "#b4b4bd", marginTop: 24, lineHeight: 1.45 }}>{profile.bio}</div>
-          <div style={{ display: "flex", marginTop: 36 }}>
-            {["Ecoglos", "IntroproAI", "Quiesora"].map((name) => (
-              <div key={name} style={{ display: "flex", marginRight: 14, padding: "10px 24px", borderRadius: 999, border: "2px solid #33333c", background: "#0c0c0f", fontSize: 24 }}>
-                {name}
-              </div>
-            ))}
-          </div>
+          <div style={{ fontSize: 28, color: "#b4b4bd", marginTop: 24, lineHeight: 1.45 }}>{profile.bio.replace(/\p{Extended_Pictographic}/gu, "").trim()}</div>
         </div>
       </div>
     ),
