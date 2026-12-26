@@ -5,7 +5,8 @@ import { CircleAlert, CircleCheck } from "lucide-react"
 import { sendContact, type ContactState } from "@/app/actions/contact"
 
 const initial: ContactState = { status: "idle", text: "" }
-const field = "mt-1 w-full rounded-xl border border-zinc-600 bg-black px-4 py-3 text-base text-ink focus:border-accent"
+const field = "mt-1 block w-full rounded-lg bg-transparent py-1 text-base font-normal text-ink placeholder:text-muted"
+const row = "block px-5 py-3 text-sm font-semibold"
 
 export function ContactForm() {
   const [state, action, pending] = useActionState(sendContact, initial)
@@ -18,26 +19,28 @@ export function ContactForm() {
   }, [state])
 
   return (
-    <section id="contact" aria-labelledby="contact-title" className="mt-4 rounded-2xl border border-line bg-surface p-5">
+    <section id="contact" aria-labelledby="contact-title" className="mt-4">
       <h1 id="contact-title" className="text-xl font-bold">Send me a message</h1>
       <p className="mt-1 text-sm text-muted">
         Fill in all three fields and tick the box. Say who you are and what you need. A confirmation will be sent to your email.
       </p>
 
       <form action={action} className="mt-4 space-y-4">
-        <label className="block text-sm font-semibold">
-          Name
-          <input name="name" required minLength={2} maxLength={60} autoComplete="name" defaultValue={state.values?.name} className={field} />
-        </label>
-        <label className="block text-sm font-semibold">
-          Email
-          <input name="email" type="email" required maxLength={254} autoComplete="email" defaultValue={state.values?.email} className={field} />
-        </label>
-        <label className="block text-sm font-semibold">
-          Message
-          <span className="ml-1 font-normal text-muted">(10 to 2,000 characters)</span>
-          <textarea name="message" required minLength={10} maxLength={2000} rows={5} defaultValue={state.values?.message} className={field} />
-        </label>
+        <div className="divide-y divide-white/10 rounded-3xl bg-card">
+          <label className={row}>
+            Name
+            <input name="name" required minLength={2} maxLength={60} autoComplete="name" placeholder="Your name" defaultValue={state.values?.name} className={field} />
+          </label>
+          <label className={row}>
+            Email
+            <input name="email" type="email" required maxLength={254} autoComplete="email" placeholder="you@example.com" defaultValue={state.values?.email} className={field} />
+          </label>
+          <label className={row}>
+            Message
+            <span className="ml-1 font-normal text-muted">(10 to 2,000 characters)</span>
+            <textarea name="message" required minLength={10} maxLength={2000} rows={5} placeholder="Who you are and what you need" defaultValue={state.values?.message} className={field} />
+          </label>
+        </div>
         <label className="flex items-start gap-3 text-sm text-muted">
           <input name="consent" type="checkbox" required defaultChecked={state.values?.consent} className="mt-0.5 h-5 w-5 shrink-0 accent-accent" />
           <span>
