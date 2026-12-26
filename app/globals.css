@@ -6,6 +6,7 @@
   color-scheme: dark;
   --bg: #000000;
   --surface: #0c0c0f;
+  --card: #1c1c21; /* boxes: a soft white tint over black */
   --line: #26262c;
   --ink: #f4f4f6;
   --muted: #a1a1ab;
