@@ -7,6 +7,7 @@ const config: Config = {
       colors: {
         bg: "var(--bg)",
         surface: "var(--surface)",
+        card: "var(--card)",
         line: "var(--line)",
         ink: "var(--ink)",
         muted: "var(--muted)",
