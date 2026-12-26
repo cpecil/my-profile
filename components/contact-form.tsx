@@ -5,8 +5,9 @@ import { CircleAlert, CircleCheck } from "lucide-react"
 import { sendContact, type ContactState } from "@/app/actions/contact"
 
 const initial: ContactState = { status: "idle", text: "" }
-const field = "mt-1 block w-full rounded-lg bg-transparent py-1 text-base font-normal text-ink placeholder:text-muted"
-const row = "block px-5 py-3 text-sm font-semibold"
+const field =
+  "-mx-3 mt-2 block w-[calc(100%+1.5rem)] rounded-xl bg-transparent px-3 py-2 text-base font-normal text-ink placeholder:text-muted focus-visible:outline-offset-0"
+const row = "block px-5 pb-3 pt-4 text-sm font-semibold"
 
 export function ContactForm() {
   const [state, action, pending] = useActionState(sendContact, initial)
@@ -19,7 +20,7 @@ export function ContactForm() {
   }, [state])
 
   return (
-    <section id="contact" aria-labelledby="contact-title" className="mt-4">
+    <section id="contact" aria-labelledby="contact-title" className="mt-6">
       <h1 id="contact-title" className="text-xl font-bold">Send me a message</h1>
       <p className="mt-1 text-sm text-muted">
         Fill in all three fields and tick the box. Say who you are and what you need. A confirmation will be sent to your email.
@@ -38,7 +39,7 @@ export function ContactForm() {
           <label className={row}>
             Message
             <span className="ml-1 font-normal text-muted">(10 to 2,000 characters)</span>
-            <textarea name="message" required minLength={10} maxLength={2000} rows={5} placeholder="Who you are and what you need" defaultValue={state.values?.message} className={field} />
+            <textarea name="message" required minLength={10} maxLength={2000} rows={5} placeholder="Who you are and what you need" defaultValue={state.values?.message} className={`${field} resize-none`} />
           </label>
         </div>
         <label className="flex items-start gap-3 text-sm text-muted">
