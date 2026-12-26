@@ -78,9 +78,9 @@ export function BottomBar({ title, emails }: { title: string; emails: string[] }
               <X aria-hidden className="h-5 w-5" />
             </button>
           </div>
-          <ul className="mt-3 space-y-2">
+          <ul className="mt-3 divide-y divide-white/10 overflow-hidden rounded-3xl bg-card">
             {emails.map((email) => (
-              <li key={email} className="flex items-center gap-2 rounded-2xl border border-line">
+              <li key={email} className="flex items-center gap-2">
                 <a href={`mailto:${email}`} className="flex min-h-[56px] min-w-0 flex-1 items-center break-all pl-4 text-sm text-accent">
                   {email}
                 </a>
