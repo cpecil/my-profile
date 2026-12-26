@@ -31,7 +31,7 @@ function Group({ title, description, pages }: { title: string; description: stri
         </span>
         <ChevronDown aria-hidden className="h-5 w-5 shrink-0 text-muted transition-transform group-open:rotate-180" />
       </summary>
-      <ul className="divide-y divide-line border-t border-line bg-black/40 pl-3">
+      <ul className="divide-y divide-white/10 border-t border-white/10 bg-black/30 pl-3">
         {pages.map((page) => (
           <li key={page.url}>
             <LinkRow link={page} />
@@ -62,9 +62,9 @@ export function FeaturedLink({ link }: { link: PageLink }) {
 
 export function LinkList({ links }: { links: LinkEntry[] }) {
   return (
-    <ul className="space-y-3">
+    <ul className="divide-y divide-white/10 overflow-hidden rounded-3xl bg-card">
       {links.map((link) => (
-        <li key={link.title} className="overflow-hidden rounded-2xl border border-line bg-surface">
+        <li key={link.title}>
           {"pages" in link ? <Group {...link} /> : <LinkRow link={link} />}
         </li>
       ))}
