@@ -35,7 +35,7 @@ export function BottomBar({ title, emails }: { title: string; emails: string[] }
     <>
       <nav
         aria-label="Quick actions"
-        className="fixed bottom-[calc(0.75rem+env(safe-area-inset-bottom))] left-1/2 z-10 flex w-[calc(100%-1.5rem)] max-w-sm -translate-x-1/2 rounded-full border border-line bg-surface p-1.5 shadow-[0_8px_30px_rgba(0,0,0,0.8)]"
+        className="fixed bottom-[calc(0.75rem+env(safe-area-inset-bottom))] left-1/2 z-10 flex w-[calc(100%-1.5rem)] max-w-sm -translate-x-1/2 rounded-full border border-white/15 bg-[rgba(40,40,48,0.55)] p-1.5 shadow-[0_8px_30px_rgba(0,0,0,0.8)] backdrop-blur-[14px] backdrop-saturate-150"
       >
         <Link href="/contact" aria-current={pathname === "/contact" ? "page" : undefined} className={`${item} aria-[current=page]:bg-accent aria-[current=page]:text-black`}>
           <MessageSquare aria-hidden className="h-5 w-5" />
